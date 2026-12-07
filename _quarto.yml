@@ -5,10 +5,22 @@ project:
 website:
   title: "Andrew Zimbelman"
   navbar:
-    left:
-      - href: index.qmd
-        text: Home
+    right:
+      - text: Home
+        href: index.qmd
+      - sidebar:my_work
+
+  
+  sidebar: 
+    id: my_work
+    title: "My Work"
+    style: "docked"
+    background: "grey"
+    collapse-level: 2
+    contents: 
+      - job_experience.qmd
       - about.qmd
+      
 
 format:
   html:

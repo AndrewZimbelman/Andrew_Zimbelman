@@ -2,9 +2,12 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "Course Projects",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "::: {layout-ncol = 2} Example\nOther Example :::",
+    "crumbs": [
+      "Course Projects"
+    ]
   },
   {
     "objectID": "index.html",
@@ -18,6 +21,6 @@
     "href": "index.html#education",
     "title": "Andrew Zimbelman",
     "section": "Education",
-    "text": "Education\nColorado State University, Fort Collins Colorado | B.S: Ecosystem Science & Sustainabilty 2022 - 2026"
+    "text": "Education\nColorado State University, Fort Collins Colorado | B.S: Ecosystem Science & Sustainability 2022 - 2026: 3.9/4.0 GPA\nColorado State University, Fort Collins Colorado | PSM: Ecosystem Science & Sustainability; Carbon Management 2025 - 2027: 4.0/4.0 GPA"
   }
 ]
