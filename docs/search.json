@@ -1,16 +1,23 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Andrew_Zimbelman",
-    "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
-  },
-  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Andrew Zimbelman",
+    "section": "",
+    "text": "Andrew is a current masters student at Colorado State University studying Ecosystem Science & Sustainability with a focus in carbon management. Their interests revolve around urban environmental health, developing ways to collect dynamic air quality information that can be seamlessly communicated to key stakeholders."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Andrew Zimbelman",
+    "section": "Education",
+    "text": "Education\nColorado State University, Fort Collins Colorado | B.S: Ecosystem Science & Sustainabilty 2022 - 2026"
   }
 ]

@@ -1,11 +1,24 @@
 ---
-title: "Andrew_Zimbelman"
+title: "Andrew Zimbelman"
+image: Andrew.jpg
+about: 
+  template: solana
+  image-shape: round
+  image-width: 20em
+  links: 
+    - icon: linkedin
+      href: https://www.linkedin.com/in/andrewzimbelman/
+    - icon: github
+      href: https://github.com/AndrewZimbelman
+    - icon: google
+      href: mailto:andrewrzimbelman2203@gmail.com
 ---
 
-This is a Quarto website.
+Andrew is a current masters student at Colorado State University studying Ecosystem Science & Sustainability with a focus in carbon management. Their interests revolve around urban environmental health, developing ways to collect dynamic air quality information that can be seamlessly communicated to key stakeholders.
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+------------------------------------------------------------------------
 
-```{r}
-1 + 1
-```
+## Education
+
+Colorado State University, Fort Collins Colorado | B.S: Ecosystem Science & Sustainabilty
+2022 - 2026 
