@@ -1,9 +1,32 @@
 ---
-title: "Course Projects"
+title: "Involvement"
 ---
 
-::: {layout-ncol = 2}
-Example 
+Colorado State University has provided me with ample experiences to involve myself 
+in meaningful work with just goals and positive impacts on the Fort Colins community. 
 
-Other Example
-:::
+## Volunteer Work 
+
+### Wildland Restoration Volunteeers 
+
+As a Wildland Restoration Volunteer, I have assisted with projects focused on site 
+maintenance as well as land preparation. 
+
+My first volunteer experience was with a local farm in Longmont Colorado. Here, we learned
+about natural methods of blocking wind and negative environmental impacts. We did so by 
+transplanting specific wind shearing crops and other bushes, supporting them with an extensive 
+mycelium network, and ensuring they received ample, space, water, and sunlight 
+
+### Rams Against Hunger 
+
+Rams Against Hunger is an organization started by Colorado State University that collects food 
+
+### Growing Food Security 
+
+### Vindeket Market 
+
+## Plant Futures 
+
+## ATFAB
+
+## Graduate Student Council 

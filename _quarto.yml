@@ -13,7 +13,7 @@ website:
   
   sidebar: 
     id: my_work
-    title: "My Work"
+    title: "My Experience"
     style: "docked"
     background: "grey"
     collapse-level: 2
