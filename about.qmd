@@ -7,6 +7,8 @@ in meaningful work with just goals and positive impacts on the Fort Colins commu
 
 ## Volunteer Work 
 
+----
+
 ### Wildland Restoration Volunteeers 
 
 As a Wildland Restoration Volunteer, I have assisted with projects focused on site 
@@ -19,14 +21,89 @@ mycelium network, and ensuring they received ample, space, water, and sunlight
 
 ### Rams Against Hunger 
 
-Rams Against Hunger is an organization started by Colorado State University that collects food 
+Rams Against Hunger is an organization started by Colorado State University that collects food from 
+CSU's Growing Food Security Organization as well as student donations. This year I had 
+a blast helping out with our annual cans around the oval volunteer event. This event takes place to collect
+canned goods for disenfranchised students. 
+
+----
+
+
+## Plant Futures
+
+I serve as the communications and outreach coordinator for the Plant Futures 
+CSU chapter. My responsibilities are comrpised of identifying opportunities for our
+club members to get involved in sustainable food system focused organizations in the Northern
+Colorado region. I look to schedule volunteer events, tours, and send out jobs and non club 
+sanctioned volunteer events. Here are some of the events we have done so far! 
 
 ### Growing Food Security 
 
+Growing Food Security is an organization run by Graduate Students at CSU. This past year, 
+Plant Futures was fortunate to help with one of their last produce harvesting events of the year.
+We collected various types of peppers and other vegetables to be donated to CSU's anti-hunger 
+organization "Rams Against Hunger". This was a great opportunity to provide our club members
+with a memorable volunteer experience with a positive impact! 
+
+----
+
+::: {#GFS layout-ncol="2"}
+
+![Volunteers](Images/GFS_Event.jpeg){width=100em}
+
+![Produce](Images/Produce.jpeg){width=100em}
+
+:::
+
+----
+
 ### Vindeket Market 
 
-## Plant Futures 
+Vindeket Market is a non-profit food rescue in Fort Collins. They are responsible for 
+collecting food that would otherwise be wasted by big food markets and selling it while
+it is still of quality and safe to eat. Vindeket Market sells their food for free, encouraging tips 
+and volunteer work before shopping. 
+
+Plant Futures had the opportunity to volunteer and tour their business, learning the 
+in's and out's of how a non-profit food rescue operates!
+
+!["Volunteer Image"](Images/Vindeket_Event.jpeg)
+
+### Expanding Horizons Farm 
+
+One of our first volunteer events was helping a non-profit farm with weeding. This was
+an organization I was working for, and it was great to put together a volunteer event that would
+provide club members with an opportunity to get involved with local scale farms while also supporting
+our farms resoration plan! Our club members also got to meet all of our farm animal friends which
+was a super fun experience! 
+
+
+----
+
+::: {#Expanding_Volunteers layout-ncol="2" layout-nrow="2"}
+
+
+![](Images/Volunteer_1.jpeg)
+
+![](Images/Volunteer_2.jpeg)
+
+![](Images/Volunteer_3.jpeg)
+
+:::
 
 ## ATFAB
 
+The Active Transportation Fee Advisory Board (ATFAB) is a campus organization that
+supports the funding and implementation of transportation projects for the CSU and Fort Collins
+community. Every year, ATFAB sends out and reviews applications to allocate funding to these projects
+and votes for projects to fund based on a variety of criteria. As a board member, I am involved in the 
+process of reviewing applications. We also review plans from the City of Fort Collins to provide feedback
+and recommendations before they apply and submit grant proposals. 
+
 ## Graduate Student Council 
+
+The Graduate Student Council is a group at CSU who is responsible for supporting graduate students
+in various dimensions of their experience while at CSU. In this position we advocate for graduate students voices, 
+and tackle recently occurring issues that graduates students experience in the CSU administration. As 
+a member of the Ecosystem Science & Sustainable department I specifically work with CSU faculty on the 
+Ecosystem Science & Sustainability board. 
